@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suporte Ajustável Aero Plus — Upsell</title>
+  <style>
+    :root {
+      --red: #e11d1d;
+      --ink: #111;
+      --muted: #666;
+      --bg: #fff;
+      --soft: #f4f4f4;
+      --green: #22c55e;
+      --green-dark: #16a34a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+    h1 {
+      text-align: center;
+      font-size: clamp(22px, 4.5vw, 30px);
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+    h1 .alert { color: var(--red); }
+    .sub {
+      text-align: center;
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .img {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto 18px;
+      background: var(--soft);
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .lead {
+      font-size: 17px;
+      margin-bottom: 14px;
+    }
+    ul.benefits {
+      list-style: none;
+      margin: 18px 0 24px;
+    }
+    ul.benefits li {
+      padding: 10px 0 10px 30px;
+      position: relative;
+      border-bottom: 1px solid #eee;
+      font-size: 16px;
+    }
+    ul.benefits li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: var(--green-dark);
+      font-weight: bold;
+    }
+    .gallery {
+      display: grid;
+      gap: 12px;
+      margin: 24px 0;
+    }
+    .gallery .img { margin: 0; }
+    .price {
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+      text-transform: uppercase;
+      margin: 28px 0 16px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: bold;
+      font-size: 18px;
+      color: #fff;
+      background: var(--green);
+      border-radius: 8px;
+      padding: 18px 16px;
+      box-shadow: 0 4px 0 var(--green-dark);
+    }
+    .btn:hover { background: var(--green-dark); }
+    .decline {
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      font-size: 14px;
+      color: #888;
+      text-decoration: underline;
+    }
+    /* Placeholder for images not available yet */
+    .img-placeholder {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #999;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+
+    <h1><span class="alert">ESPERE!</span> Seu Aero Plus merece o suporte certo. Instale em 30 segundos, sem furar a parede.</h1>
+
+    <img class="img" src="imagens-upsell-ar/produto.png" alt="Suporte ajustável instalado no ar condicionado Aero Plus">
+
+
+    <p class="sub">Suporte ajustável exclusivo para o ar condicionado Aero Plus, com fixação autoadesiva que aguenta até 50 kg.</p>
+
+    <p class="lead">Você acabou de garantir o seu Aero Plus. Agora falta o detalhe que deixa a instalação perfeita:</p>
+
+    <ul class="benefits">
+      <li><strong>Sem furar a parede.</strong> A fixação é por pressão e autoadesiva, então você não precisa de furadeira, bucha nem parafuso.</li>
+      <li><strong>Em menos de 30 segundos</strong> está pronto para uso.</li>
+      <li><strong>Muda de lugar quando quiser.</strong> Tire do quarto e coloque na sala na mesma hora, sem deixar marca na parede.</li>
+      <li><strong>Aguenta até 50 kg.</strong> Feito para segurar o aparelho com firmeza.</li>
+    </ul>
+
+    <p class="lead">Veja como ele fica no quarto e na sala:</p>
+
+    <div class="gallery">
+      <img class="img" src="imagens-upsell-ar/ambiente-sala.png" alt="Ar condicionado Aero Plus com suporte na sala">
+      <img class="img" src="imagens-upsell-ar/ambiente-quarto.png" alt="Ar condicionado Aero Plus com suporte no quarto">
+    </div>
+
+    <p class="price">Toque no botão abaixo e garanta seu suporte por R$ 167,00</p>
+
+    <!-- Substitua href pelo link do checkout -->
+    <a class="btn" href="#">Quero o suporte exclusivo</a>
+
+    <!-- Botão de recusa: texto simples, sem destaque -->
+    <a class="decline" href="#">Não, obrigado. Prefiro continuar sem o suporte.</a>
+
+  </main>
+</body>
+</html>
